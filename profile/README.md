@@ -46,7 +46,7 @@ Passionate about server infrastructure, desktop apps, and everything that happen
 
 ## Projects
 
-### [Vortex SMP](https://vortex-smp.fr)
+### [Vortex SMP](https://www.vortex-smp.fr)
 A Minecraft SMP server — I handle the full technical stack: infrastructure, configuration, plugins, and development.
 
 ### [OpenVMC](https://github.com/Open-VMC)
